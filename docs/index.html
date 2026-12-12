@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChatPrint — Export ChatGPT &amp; Claude to Clean PDF, Word &amp; Obsidian ($19 Once)</title>
+  <meta name="description" content="Turn ChatGPT, Claude, and DeepSeek conversations into clean print-grade PDF, Microsoft Word (.doc), and Obsidian Markdown with rendered LaTeX math, syntax-highlighted code, and crisp tables. 100% browser-local." />
+  <link rel="canonical" href="https://chatprint.meloza.app/" />
+  <meta property="og:title" content="ChatPrint — ChatGPT &amp; Claude to Clean PDF, Word &amp; Obsidian ($19 Once)" />
+  <meta property="og:description" content="Fix broken LaTeX equations, ugly code blocks, and mangled tables when exporting AI chats. 100% offline in browser." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    
+    <header class="site-hdr">
+      <a class="brand" href="./index.html">Chat<span>Print</span> <span class="brand-tag">LaTeX · Code · Tables</span></a>
+      <nav class="nav-links"><a href="#tool">Live Formatter</a><a href="#why">Why Local?</a><a href="#pricing" class="cta-sm">Get Lifetime Pro ($19)</a></nav>
+    </header>
+    
+        <section class="hero">
+          <div class="eyebrow">Built from r/ChatGPT &amp; r/ClaudeAI export complaints · Zero monthly subscription</div>
+          <h1>Export ChatGPT &amp; Claude Chats to Clean PDF &amp; Word — Without Broken LaTeX, Black Code Boxes, or $12/mo Extensions.</h1>
+          <p class="lead">
+            Direct copy-paste from ChatGPT or Claude ruins math formulas, collapses tables, and turns code blocks into dark ink blobs.
+            <strong>ChatPrint</strong> formats your AI conversations into board-ready <strong>PDF, Word (.doc), and Obsidian Markdown</strong>
+            <strong>100% locally in your browser</strong> — zero uploads, zero broken DOM scrapers.
+          </p>
+          <div class="trust-strip">
+            <span>✓ Offline LaTeX math fractions &amp; Greek symbols</span>
+            <span>✓ Print-safe syntax-highlighted code blocks</span>
+            <span>✓ Imports Markdown OR ChatGPT conversations.json</span>
+            <span>✓ $19 once — includes Chrome MV3 Companion Extension</span>
+          </div>
+          
+        <div class="video-showcase">
+          <video autoplay muted loop playsinline controls poster="./assets/demo-poster.jpg">
+            <source src="./assets/chatprint-demo-16x9.mp4" type="video/mp4" />
+          </video>
+        </div>
+        </section>
+
+    <section class="tool-shell" id="tool">
+      <div class="tool-topbar">
+        <span class="pro-badge" id="cp-pro-badge">Loading...</span>
+        <span class="privacy-pill">🔒 0 KB Uploaded · 100% Offline Engine</span>
+      </div>
+
+      <div class="controls-bar">
+        <div class="ctrl">
+          <label for="cp-doc-title">Document Title</label>
+          <input id="cp-doc-title" type="text" value="SaaS Unit Economics: NDR &amp; LTV:CAC Board Brief" />
+        </div>
+        <div class="ctrl">
+          <label for="cp-doc-author">Header / Author / Client Label</label>
+          <input id="cp-doc-author" type="text" value="Prepared locally · Internal Strategy Memo" />
+        </div>
+        <div class="ctrl">
+          <label for="cp-theme">Editorial Print Theme</label>
+          <select id="cp-theme">
+            <option value="academic">Academic Paper (Serif · Free)</option>
+            <option value="executive">Executive Consulting Brief (Pro)</option>
+            <option value="tech">Technical RFC Spec (Pro)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cp-status" id="cp-status">Live preview active — paste any ChatGPT / Claude response or upload ChatGPT conversations.json locally.</div>
+
+      <div class="split-workbench">
+        <div>
+          <div class="pane-hdr">
+            <span>RAW AI MARKDOWN / CHAT TRANSCRIPT</span>
+            <div style="display:flex;gap:6px;">
+              <input type="file" id="cp-file-input" accept=".md,.txt,.json" hidden />
+              <button type="button" class="btn btn-ghost btn-sm" onclick="document.getElementById('cp-file-input').click();">📂 Load .md / .json</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="cp-btn-sample">✨ Sample AI Chat</button>
+            </div>
+          </div>
+          <textarea id="cp-input" class="editor-area" spellcheck="false" placeholder="Paste ChatGPT / Claude / DeepSeek Markdown here..."></textarea>
+        </div>
+        <div>
+          <div class="pane-hdr">
+            <span>PRINT-GRADE LIVE DOCUMENT PREVIEW</span>
+            <span>LaTeX ✓ · Code ✓ · Tables ✓</span>
+          </div>
+          <div id="cp-preview" class="cp-paper theme-academic"></div>
+        </div>
+      </div>
+
+      <div class="export-bar">
+        <button type="button" class="btn btn-dark" id="cp-btn-pdf">🖨 Print / Save Vector PDF (Free)</button>
+        <button type="button" class="btn btn-primary" id="cp-btn-word">📘 Export Word (.doc) · Pro</button>
+        <button type="button" class="btn btn-ghost" id="cp-btn-obsidian">💎 Export Obsidian (.md + YAML) · Pro</button>
+        <button type="button" class="btn btn-ghost" id="cp-btn-html">📄 Export Standalone HTML</button>
+      </div>
+    </section>
+
+    
+        <section class="section" id="why">
+          <h2>Why ChatGPT &amp; Claude Power Users Ditch Broken Exporter Extensions</h2>
+          <p class="sub">Every time OpenAI or Anthropic tweaks a CSS class, brittle browser extensions break — or demand a $12/mo subscription just to export clean Word &amp; PDF reports.</p>
+          <div class="compare-grid">
+            <div class="card">
+              <h3>😫 Native Copy-Paste / Cmd+P</h3>
+              <ul>
+                <li>Raw <code>$$\frac&#123;a&#125;&#123;b&#125;$$</code> gibberish instead of clean equations</li>
+                <li>Tables lose borders and wrap into unreadable columns</li>
+                <li>Dark-mode code blocks waste printer ink and clip long lines</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>💸 Cloud Converters &amp; SaaS Extensions ($9–$15/mo)</h3>
+              <ul>
+                <li>Forces you to send confidential company/client AI chats to external servers</li>
+                <li>Recurring monthly charges just to format text you already wrote</li>
+                <li>Locks Word (.doc) and executive themes behind ongoing paywalls</li>
+              </ul>
+            </div>
+            <div class="card" style="border-color:#1d4ed8;background:#f8fbff;">
+              <h3>✨ ChatPrint Local Studio ($19 Once)</h3>
+              <ul>
+                <li><strong>100% offline browser engine</strong> — 0 KB uploaded, safe for client &amp; legal work</li>
+                <li><strong>4 Editorial Print Themes</strong>: Academic Paper, Executive Brief, Technical Spec, Obsidian</li>
+                <li><strong>1-Click Word (.doc), Vector PDF, Obsidian YAML (.md)</strong> + ChatGPT JSON import</li>
+                <li><strong>Bonus Chrome/Edge MV3 Extension</strong> included inside your offline Pro ZIP</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="pricing">
+          <div class="pricing-box">
+            <div class="pricing-top">
+              <div>
+                <div style="color:#60a5fa;font-weight:800;font-size:0.82rem;text-transform:uppercase;letter-spacing:0.06em;">Founding Member Lifetime Pass</div>
+                <h2 style="text-align:left;margin:4px 0 0;color:#fff;">ChatPrint Pro + Offline App + Chrome Extension</h2>
+              </div>
+              <div class="price-tag">$19 <small>USD once · no subscription</small></div>
+            </div>
+            <ul>
+              <li>✓ 1-Click Microsoft Word (.doc) with clean math &amp; tables</li>
+              <li>✓ 1-Click Obsidian Markdown (.md) with YAML frontmatter</li>
+              <li>✓ All 4 Editorial Themes + zero footer watermark</li>
+              <li>✓ Import raw Markdown or full ChatGPT conversations.json</li>
+              <li>✓ Standalone Offline HTML5 Studio (works with Wi-Fi off)</li>
+              <li>✓ Bonus: Chrome / Edge MV3 1-Click Chat Capture Extension</li>
+            </ul>
+            <a class="btn btn-primary" href="https://www.creem.io/product/prod_DszIJkBgbnIj6yk53hqWS" target="_blank" rel="noopener">
+              Get ChatPrint Pro Lifetime ($19 One-Time) →
+            </a>
+            <div class="guarantee">Instant automated download after Creem checkout · 14-day no-questions-asked refund guarantee · support@meloza.app</div>
+          </div>
+        </section>
+    
+    <footer class="site-ftr">
+      <div>© 2026 ChatPrint by Meloza · Built for ChatGPT, Claude &amp; DeepSeek power users tired of broken copy-paste &amp; $12/mo exporter subscriptions.</div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;">
+        <a href="./terms.html">Terms</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./refund.html">Refunds</a>
+        <a href="mailto:support@meloza.app">support@meloza.app</a>
+      </div>
+    </footer>
+  </div>
+  <script src="./assets/chatprint.js"></script>
+  <script data-meloza-analytics="chatprint">(function(){try{if(location.protocol!=='https:'||navigator.webdriver||/bot|crawl|spider|slurp|headless|lighthouse|pagespeed|gtmetrix|pingdom|curl|wget|python/i.test(navigator.userAgent||''))return;var s='chatprint',d=new Date(Date.now()+288e5).toISOString().slice(0,10).replace(/-/g,'_'),b='https://abacus.jasoncameron.dev/hit/meloza_analytics_9f4c2e8a/';fetch(b+'pv_'+s+'_'+d,{mode:'cors',keepalive:true}).catch(function(){});fetch(b+'tot_'+s,{mode:'cors',keepalive:true}).catch(function(){});var k='_mz_uv_'+s+'_'+d;if(!localStorage.getItem(k)){localStorage.setItem(k,'1');fetch(b+'uv_'+s+'_'+d,{mode:'cors',keepalive:true}).catch(function(){});}}catch(e){}})();</script>
+</body>
+</html>

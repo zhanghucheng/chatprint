@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chatprint.meloza.app/sitemap.xml
